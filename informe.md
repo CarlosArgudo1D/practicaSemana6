@@ -28,13 +28,6 @@ El uso de una red interna en Docker permite que los contenedores se comuniquen e
 
 En conjunto, estos componentes permiten simular un entorno profesional de servidores web moderno y modular.  
 
-**Ejemplo de arquitectura:**  
-
-![Arquitectura Docker](https://i.imgur.com/7oS1tN0.png)  
-_Figura 1-1. Diagrama de contenedores (máx. 800px)._
-
----
-
 ## 4. Conocimientos previos  
 
 Para realizar esta práctica el estudiante debe conocer:
@@ -89,7 +82,7 @@ cd practica-wordpress-docker
 
 ### **Paso 2: Crear el archivo docker-compose.yml**
 
-![Creando y editando el archivo YAML](creando-editando-yml.png)
+![Creando y editando el archivo YAML](capturas/creando-editando-yml.png)
 _Figura 1-1. Creación y edición del archivo `docker-compose.yml`._
 
 version: "3.8"
@@ -150,7 +143,7 @@ networks:
 ### **Paso 3: Levantar los contenedores**
 docker-compose up -d
 
-![Levantando contenedores con Docker Compose](levantando-docker.png)
+![Levantando contenedores con Docker Compose](capturas/levantando-docker.png)
 _Figura 1-2. Ejecución del comando `docker-compose up -d` para iniciar servicios._
 
 
@@ -161,10 +154,10 @@ WordPress: http://localhost:8080
 phpMyAdmin: http://localhost:8081
 
 
-![Instalación inicial de WordPress](wordpress.png)
+![Instalación inicial de WordPress](capturas/wordpress.png)
 _Figura 1-3. Pantalla de configuración inicial de WordPress._
 
-![Interfaz phpMyAdmin](phpMyAdmin.png)
+![Interfaz phpMyAdmin](capturas/phpMyAdmin.png)
 _Figura 1-4. Acceso a la interfaz phpMyAdmin desde el navegador._
 
 
@@ -180,7 +173,7 @@ phpMyAdmin permita visualizar la base de datos wordpress.
 
 El volumen persista los datos aunque los contenedores se reinicien.
 
-![Comprobación de contenedores](comprobacion-de-contenedores.png)
+![Comprobación de contenedores](capturas/comprobacion-de-contenedores.png)
 _Figura 1-5. Comprobación del estado de los contenedores con `docker ps`._
 
 
